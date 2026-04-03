@@ -1,0 +1,10 @@
+Annotator User ID,Ground Truth Tasks Seen,Total Questions Compared,Questions Matched,Accuracy (%),Cohort Mean Accuracy (%),Flag for Review,Flag Reason
+2w04p,1,2,0,0.0,75.9,YES,Accuracy 0.0% is more than 1σ below cohort mean (75.9%)
+kabTG,2,4,2,50.0,75.9,NO,
+RWIej,1,2,1,50.0,75.9,NO,
+zkyxz,4,6,5,83.3,75.9,NO,
+azEvj,1,2,2,100.0,75.9,NO,
+Cx121,4,7,7,100.0,75.9,NO,
+76lWW,3,5,5,100.0,75.9,NO,
+7JMHx,1,2,2,100.0,75.9,NO,
+xpkWQ,1,2,2,100.0,75.9,NO,

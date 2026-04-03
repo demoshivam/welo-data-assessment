@@ -1,0 +1,118 @@
+{
+  "project_summary": {
+    "total_annotations": 90,
+    "project_avg_lead_time_s": 51.93
+  },
+  "annotators": [
+    {
+      "annotator_user_id": "Cx121",
+      "total_annotations_completed": 12,
+      "avg_lead_time_s": 50.41,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": -1.53,
+        "diff_percent": -2.94
+      },
+      "avg_agreement_score_pct": 75
+    },
+    {
+      "annotator_user_id": "RWIej",
+      "total_annotations_completed": 11,
+      "avg_lead_time_s": 53.86,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": 1.92,
+        "diff_percent": 3.71
+      },
+      "avg_agreement_score_pct": 77.3
+    },
+    {
+      "annotator_user_id": "zkyxz",
+      "total_annotations_completed": 11,
+      "avg_lead_time_s": 51.48,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": -0.45,
+        "diff_percent": -0.87
+      },
+      "avg_agreement_score_pct": 86.4
+    },
+    {
+      "annotator_user_id": "xpkWQ",
+      "total_annotations_completed": 9,
+      "avg_lead_time_s": 55.41,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": 3.48,
+        "diff_percent": 6.7
+      },
+      "avg_agreement_score_pct": 72.2
+    },
+    {
+      "annotator_user_id": "76lWW",
+      "total_annotations_completed": 9,
+      "avg_lead_time_s": 51.14,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": -0.79,
+        "diff_percent": -1.53
+      },
+      "avg_agreement_score_pct": 77.8
+    },
+    {
+      "annotator_user_id": "2w04p",
+      "total_annotations_completed": 9,
+      "avg_lead_time_s": 48.79,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": -3.14,
+        "diff_percent": -6.05
+      },
+      "avg_agreement_score_pct": 66.7
+    },
+    {
+      "annotator_user_id": "azEvj",
+      "total_annotations_completed": 8,
+      "avg_lead_time_s": 40.66,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": -11.27,
+        "diff_percent": -21.7
+      },
+      "avg_agreement_score_pct": 81.3
+    },
+    {
+      "annotator_user_id": "7JMHx",
+      "total_annotations_completed": 8,
+      "avg_lead_time_s": 56.68,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": 4.75,
+        "diff_percent": 9.15
+      },
+      "avg_agreement_score_pct": 68.8
+    },
+    {
+      "annotator_user_id": "wcLJ8",
+      "total_annotations_completed": 8,
+      "avg_lead_time_s": 58.18,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": 6.25,
+        "diff_percent": 12.03
+      },
+      "avg_agreement_score_pct": 62.5
+    },
+    {
+      "annotator_user_id": "kabTG",
+      "total_annotations_completed": 5,
+      "avg_lead_time_s": 53.61,
+      "project_avg_lead_time_s": 51.93,
+      "lead_time_vs_project_avg": {
+        "diff_seconds": 1.68,
+        "diff_percent": 3.23
+      },
+      "avg_agreement_score_pct": 80
+    }
+  ]
+}

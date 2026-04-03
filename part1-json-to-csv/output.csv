@@ -1,0 +1,91 @@
+Task ID,Category,Selections,Annotator User ID,Q1: Does the list have more than one option?,Q2: Are the selections distinct?,Q3: Which selections are not distinct?,Q4: Why are they not distinct?
+52536,Container,Bottle,azEvj,Yes,No,,
+52536,Container,Bottle,kabTG,No,,,
+52541,Departments,"Plastic Raw Materials, Plastic Sheets, Arts, Crafts & Sewing, Occupational Health & Safety Products, Safety Signs & Signals, Patio, Lawn & Garden, Home & Kitchen",RWIej,Yes,No,Plastic...,Plastic sheets are also plastic raw material
+52541,Departments,"Plastic Raw Materials, Plastic Sheets, Arts, Crafts & Sewing, Occupational Health & Safety Products, Safety Signs & Signals, Patio, Lawn & Garden, Home & Kitchen",xpkWQ,Yes,Yes,,
+52549,Fashion,Top Brands,7JMHx,No,,,
+52549,Fashion,Top Brands,wcLJ8,No,,,
+52574,Automotive,Vehicle Specific Fit,76lWW,No,,,
+52574,Automotive,Vehicle Specific Fit,2w04p,No,,,
+52581,Condition,"New, Used",Cx121,Yes,Yes,,
+52581,Condition,"New, Used",zkyxz,Yes,Yes,,
+52594,Beauty,Premium Brands,76lWW,No,,,
+52594,Beauty,Premium Brands,wcLJ8,No,,,
+52636,Color,"White, Multi, Blue, Black, Grey, Brown, Red, Pink, Orange, Yellow, Green, Purple, Vilot",7JMHx,Yes,No,"Purple, Vilot","Purple, and Vilot are too similar colors to be distinct"
+52636,Color,"White, Multi, Blue, Black, Grey, Brown, Red, Pink, Orange, Yellow, Green, Purple, Vilot",azEvj,Yes,No,"purple,vilot",Some of the same colors
+52668,Local Stores,"Fresh, Whole Foods Market",zkyxz,Yes,Yes,,
+52668,Local Stores,"Fresh, Whole Foods Market",RWIej,Yes,Yes,,
+52716,Fashion,"Guchi,louis vuitton",76lWW,Yes,Yes,,
+52716,Fashion,"Guchi,louis vuitton",2w04p,No,,,
+52737,Fashion,"Our Brands, Premium Brands, Top Brands",RWIej,Yes,Yes,,
+52744,Fashion,"Levi, Lululemon",wcLJ8,Yes,Yes,,
+52744,Fashion,"Levi, Lululemon",RWIej,Yes,Yes,,
+52755,Fashion,"Converse, Nike, Adidas",2w04p,Yes,Yes,,
+52755,Fashion,"Converse, Nike, Adidas",wcLJ8,Yes,No,Shoes,All these brands look the same: ugly
+52761,Condition,"New, Used",wcLJ8,Yes,Yes,,
+52761,Condition,"New, Used",xpkWQ,No,,,
+52771,Color,"Black, White, Red, Blue, Silver",zkyxz,Yes,No,,
+52771,Color,"Black, White, Red, Blue, Silver",7JMHx,Yes,Yes,,
+52793,Sports,"Football, Soccer, Baseball, Cricket",xpkWQ,Yes,No,Cricket,Not a real sport
+52793,Sports,"Football, Soccer, Baseball, Cricket",2w04p,Yes,No,"Football, Soccer","Futball, Soccer are the same sport"
+52794,Electronics,"Samsung, Sony, LG",azEvj,Yes,Yes,,
+52794,Electronics,"Samsung, Sony, LG",kabTG,Yes,Yes,,
+52795,Books,Best Sellers,Cx121,No,,,
+52795,Books,Best Sellers,xpkWQ,No,,,
+52796,Fitness,"Yoga, Running, Jogging, Weightlifting",Cx121,Yes,Yes,,
+52796,Fitness,"Yoga, Running, Jogging, Weightlifting",2w04p,Yes,No,"Running, Jogging",Running and Jogging are essentially the same activity
+52796,Fitness,"Yoga, Running, Jogging, Weightlifting",Cx121,Yes,Yes,,
+52797,Furniture,"Ikea, Ashley, La-Z-Boy",zkyxz,Yes,Yes,,
+52797,Furniture,"Ikea, Ashley, La-Z-Boy",76lWW,Yes,Yes,,
+52798,Toys,Trending,xpkWQ,No,,,
+52798,Toys,Trending,Cx121,No,,,
+52799,Color,"Red, Blue, Beige, Tan, Green",zkyxz,Yes,No,"Beige, Tan",Beige and Tan are too similar in color
+52799,Color,"Red, Blue, Beige, Tan, Green",kabTG,Yes,Yes,,
+52800,Appliances,"Refrigerators, Washers, Dryers",azEvj,Yes,Yes,,
+52800,Appliances,"Refrigerators, Washers, Dryers",7JMHx,Yes,Yes,,
+52801,Pet Supplies,Top Rated,zkyxz,No,,,
+52801,Pet Supplies,Top Rated,76lWW,No,,,
+52802,Automotive,"Toyota, Ford, Lincoln, Honda",7JMHx,Yes,No,"Ford, Lincoln",Lincoln is a luxury brand under Ford
+52802,Automotive,"Toyota, Ford, Lincoln, Honda",wcLJ8,Yes,Yes,,
+52803,Jewelry,"Tiffany, Cartier, Pandora",wcLJ8,Yes,Yes,,
+52803,Jewelry,"Tiffany, Cartier, Pandora",zkyxz,Yes,Yes,,
+52804,Grocery,Organic,76lWW,No,,,
+52804,Grocery,Organic,2w04p,No,,,
+52805,Fashion,"Jeans, Sweater, Pullover, Jacket",azEvj,Yes,No,"Sweater, Pullover",Sweater and Pullover are similar types of clothing
+52805,Fashion,"Jeans, Sweater, Pullover, Jacket",xpkWQ,Yes,Yes,,
+52806,Tools,"DeWalt, Bosch, Makita",wcLJ8,Yes,Yes,,
+52806,Tools,"DeWalt, Bosch, Makita",7JMHx,Yes,Yes,,
+52807,Baby,New Arrivals,azEvj,No,,,
+52807,Baby,New Arrivals,zkyxz,No,,,
+52808,Electronics,"Laptop, Notebook, Tablet, Desktop",7JMHx,Yes,No,"Laptop, Notebook",Laptop and Notebook are synonymous terms
+52808,Electronics,"Laptop, Notebook, Tablet, Desktop",Cx121,Yes,Yes,,
+52809,Sports,"Tennis, Golf, Swimming",76lWW,Yes,Yes,,
+52809,Sports,"Tennis, Golf, Swimming",Cx121,Yes,Yes,,
+52810,Health,Vitamins,azEvj,No,,,
+52810,Health,Vitamins,xpkWQ,No,,,
+52811,Furniture,"Table, Chair, Couch, Sofa",76lWW,Yes,No,"Couch, Sofa",Couch and Sofa are interchangeable terms
+52811,Furniture,"Table, Chair, Couch, Sofa",2w04p,Yes,Yes,,
+52812,Beauty,"L'OrÃ©al, Maybelline, EstÃ©e Lauder",kabTG,Yes,Yes,,
+52812,Beauty,"L'OrÃ©al, Maybelline, EstÃ©e Lauder",xpkWQ,Yes,Yes,,
+52813,Office,Stationery,RWIej,No,,,
+52813,Office,Stationery,Cx121,No,,,
+52814,Outdoor,"Camping, Hiking, Trekking, Fishing",RWIej,Yes,No,"Hiking, Trekking",Hiking and Trekking are very similar activities
+52814,Outdoor,"Camping, Hiking, Trekking, Fishing",76lWW,Yes,Yes,,
+52815,Kitchen,"Cuisinart, KitchenAid, Le Creuset",2w04p,Yes,Yes,,
+52815,Kitchen,"Cuisinart, KitchenAid, Le Creuset",kabTG,Yes,Yes,,
+52816,Gaming,New Releases,7JMHx,No,,,
+52816,Gaming,New Releases,Cx121,No,,,
+52817,Fashion,"Shirt, T-Shirt, Pants, Skirt",xpkWQ,Yes,No,"Shirt, T-Shirt",Shirt and T-Shirt are too similar in style
+52817,Fashion,"Shirt, T-Shirt, Pants, Skirt",Cx121,Yes,Yes,,
+52818,Home,"Rugs, Curtains, Lamps",azEvj,Yes,Yes,,
+52818,Home,"Rugs, Curtains, Lamps",RWIej,Yes,Yes,,
+52819,Music,Vinyl,Cx121,No,,,
+52819,Music,Vinyl,zkyxz,No,,,
+52820,Sports,"Cycling, Biking, Running, Swimming",RWIej,Yes,No,"Cycling, Biking",Cycling and Biking refer to the same activity
+52820,Sports,"Cycling, Biking, Running, Swimming",2w04p,Yes,Yes,,
+52821,Fashion,"Zara, H&M, Uniqlo",zkyxz,Yes,Yes,,
+52821,Fashion,"Zara, H&M, Uniqlo",RWIej,Yes,Yes,,
+52822,Electronics,Accessories,zkyxz,No,,,
+52822,Electronics,Accessories,RWIej,No,,,
+52823,Accessories,"Wallet, Billfold, Belt, Hat",Cx121,Yes,No,"Wallet, Billfold",Wallet and Billfold are synonyms
+52823,Accessories,"Wallet, Billfold, Belt, Hat",RWIej,Yes,Yes,,

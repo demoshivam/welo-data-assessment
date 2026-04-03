@@ -1,0 +1,396 @@
+{
+  "summary": {
+    "tasks_with_ground_truth": 9,
+    "cohort_mean_accuracy_pct": 75.93,
+    "cohort_stddev_pct": 33.44,
+    "flag_threshold_pct": 42.49,
+    "flagging_method": "Annotators scoring more than 1 standard deviation below cohort mean are flagged"
+  },
+  "annotators": [
+    {
+      "annotator_user_id": "2w04p",
+      "ground_truth_tasks_seen": 1,
+      "total_questions_compared": 2,
+      "questions_matched": 0,
+      "accuracy_pct": 0,
+      "flagged_for_review": true,
+      "flag_reason": "Accuracy 0.0% is more than 1σ below cohort mean (75.9%)",
+      "task_details": [
+        {
+          "task_id": "52716",
+          "questions_compared": 2,
+          "questions_matched": 0,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "No",
+              "matched": false
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "(absent)",
+              "matched": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "kabTG",
+      "ground_truth_tasks_seen": 2,
+      "total_questions_compared": 4,
+      "questions_matched": 2,
+      "accuracy_pct": 50,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52536",
+          "questions_compared": 2,
+          "questions_matched": 0,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "No",
+              "matched": false
+            },
+            "distinct": {
+              "ground_truth": "No",
+              "annotator_answer": "(absent)",
+              "matched": false
+            }
+          }
+        },
+        {
+          "task_id": "52812",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "RWIej",
+      "ground_truth_tasks_seen": 1,
+      "total_questions_compared": 2,
+      "questions_matched": 1,
+      "accuracy_pct": 50,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52823",
+          "questions_compared": 2,
+          "questions_matched": 1,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "No",
+              "annotator_answer": "Yes",
+              "matched": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "zkyxz",
+      "ground_truth_tasks_seen": 4,
+      "total_questions_compared": 6,
+      "questions_matched": 5,
+      "accuracy_pct": 83.33,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52581",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52771",
+          "questions_compared": 2,
+          "questions_matched": 1,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "No",
+              "matched": false
+            }
+          }
+        },
+        {
+          "task_id": "52801",
+          "questions_compared": 1,
+          "questions_matched": 1,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "No",
+              "annotator_answer": "No",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52819",
+          "questions_compared": 1,
+          "questions_matched": 1,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "No",
+              "annotator_answer": "No",
+              "matched": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "azEvj",
+      "ground_truth_tasks_seen": 1,
+      "total_questions_compared": 2,
+      "questions_matched": 2,
+      "accuracy_pct": 100,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52536",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "No",
+              "annotator_answer": "No",
+              "matched": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "Cx121",
+      "ground_truth_tasks_seen": 4,
+      "total_questions_compared": 7,
+      "questions_matched": 7,
+      "accuracy_pct": 100,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52581",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52809",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52819",
+          "questions_compared": 1,
+          "questions_matched": 1,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "No",
+              "annotator_answer": "No",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52823",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "No",
+              "annotator_answer": "No",
+              "matched": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "76lWW",
+      "ground_truth_tasks_seen": 3,
+      "total_questions_compared": 5,
+      "questions_matched": 5,
+      "accuracy_pct": 100,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52716",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52801",
+          "questions_compared": 1,
+          "questions_matched": 1,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "No",
+              "annotator_answer": "No",
+              "matched": true
+            }
+          }
+        },
+        {
+          "task_id": "52809",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "7JMHx",
+      "ground_truth_tasks_seen": 1,
+      "total_questions_compared": 2,
+      "questions_matched": 2,
+      "accuracy_pct": 100,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52771",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "annotator_user_id": "xpkWQ",
+      "ground_truth_tasks_seen": 1,
+      "total_questions_compared": 2,
+      "questions_matched": 2,
+      "accuracy_pct": 100,
+      "flagged_for_review": false,
+      "flag_reason": null,
+      "task_details": [
+        {
+          "task_id": "52812",
+          "questions_compared": 2,
+          "questions_matched": 2,
+          "breakdown": {
+            "multiple": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            },
+            "distinct": {
+              "ground_truth": "Yes",
+              "annotator_answer": "Yes",
+              "matched": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
